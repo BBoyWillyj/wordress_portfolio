@@ -1,0 +1,44 @@
+
+[09:28:22 UTC] [INFO] Image subsizes deferral enabled for import
+[09:28:22 UTC] [INFO] Image subsizes deferral enabled for import
+[09:28:22 UTC] [INFO] Image subsizes deferral enabled for import
+[09:28:22 UTC] [INFO] Image subsizes deferral enabled for import
+[09:28:23 UTC] [INFO] Image subsizes deferral enabled for import
+[09:28:23 UTC] [INFO] Image subsizes deferral enabled for import
+[09:28:39 UTC] [INFO] Image subsizes deferral enabled for import
+[09:28:42 UTC] [INFO] Image subsizes deferral enabled for import
+[09:28:42 UTC] [INFO] Starting import process | Context: {"template_type":"classic","uuid":""}
+[09:28:42 UTC] [INFO] Started Import Process
+[09:28:42 UTC] [INFO] # System Details: 
+[09:28:42 UTC] [INFO] Debug Mode 		: Disabled
+[09:28:42 UTC] [INFO] Operating System 	: WINNT
+[09:28:42 UTC] [INFO] Software 		: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12
+[09:28:42 UTC] [INFO] MySQL version 		: 10.4.32
+[09:28:42 UTC] [INFO] XML Reader 		: Yes
+[09:28:42 UTC] [INFO] PHP Version 		: 8.2.12
+[09:28:42 UTC] [INFO] PHP Max Input Vars 	: 1000
+[09:28:42 UTC] [INFO] PHP Max Post Size 	: 40M
+[09:28:42 UTC] [INFO] PHP Extension GD 	: No
+[09:28:42 UTC] [INFO] PHP Max Execution Time 	: 120
+[09:28:42 UTC] [INFO] Max Upload Size 	: 40 MB
+[09:28:42 UTC] [INFO] Memory Limit 		: Current memory limit 40M. We recommend setting memory to at least 64M.
+[09:28:42 UTC] [INFO] Timezone 		: 0
+[09:28:42 UTC] [INFO] 
+-----
+
+[09:28:42 UTC] [INFO] Importing Started! - 09:28:42 UTC
+[09:28:43 UTC] [INFO] ---
+
+[09:28:43 UTC] [INFO] WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+[09:28:43 UTC] [INFO] https://wpastra.com/docs/?p=1314&utm_source=demo-import-panel&utm_campaign=import-error&utm_medium=wp-dashboard
+
+[09:28:43 UTC] [INFO] ---
+
+[09:28:43 UTC] [SUCCESS] Import process start flag set successfully | Context: {"template_type":"classic"}
+[09:28:43 UTC] [INFO] Image subsizes deferral enabled for import
+[09:28:43 UTC] [INFO] Image subsizes deferral enabled for import
+[09:28:43 UTC] [SUCCESS] {"required_plugins":{"active":[],"inactive":[],"notinstalled":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor","action":"http:\/\/localhost\/portfolio\/wp-admin\/update.php?action=install-plugin&plugin=elementor&_wpnonce=a4fdb28b2f"},{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/portfolio\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=8835995922"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite","action":"http:\/\/localhost\/portfolio\/wp-admin\/update.php?action=install-plugin&plugin=header-footer-elementor&_wpnonce=eb581bfc13"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms","action":"http:\/\/localhost\/portfolio\/wp-admin\/update.php?action=install-plugin&plugin=sureforms&_wpnonce=03f1db039a"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[],"inactive":[],"notinstalled":[{"slug":"elementor","init":"elementor\/elementor.php","name":"Elementor","action":"http:\/\/localhost\/portfolio\/wp-admin\/update.php?action=install-plugin&plugin=elementor&_wpnonce=a4fdb28b2f"},{"slug":"wpforms-lite","init":"wpforms-lite\/wpforms.php","name":"WPForms Lite","action":"http:\/\/localhost\/portfolio\/wp-admin\/update.php?action=install-plugin&plugin=wpforms-lite&_wpnonce=8835995922"},{"slug":"header-footer-elementor","init":"header-footer-elementor\/header-footer-elementor.php","name":"Ultimate Addons for Elementor Lite","action":"http:\/\/localhost\/portfolio\/wp-admin\/update.php?action=install-plugin&plugin=header-footer-elementor&_wpnonce=eb581bfc13"},{"slug":"sureforms","init":"sureforms\/sureforms.php","name":"SureForms","action":"http:\/\/localhost\/portfolio\/wp-admin\/update.php?action=install-plugin&plugin=sureforms&_wpnonce=03f1db039a"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[09:29:23 UTC] [INFO] Image subsizes deferral enabled for import
+[09:29:39 UTC] [INFO] Image subsizes deferral enabled for import
+[09:29:40 UTC] [INFO] Image subsizes deferral enabled for import
+[09:29:58 UTC] [INFO] Import process completed. Cleaning up log file option.
